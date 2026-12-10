@@ -1,0 +1,2 @@
+# .github
+StaticBox organization profile
